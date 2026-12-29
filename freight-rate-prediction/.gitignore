@@ -1,0 +1,5 @@
+.venv/
+data/
+__pycache__/
+NEXT_STEPS.txt
+LOOM_SCRIPT.txt
